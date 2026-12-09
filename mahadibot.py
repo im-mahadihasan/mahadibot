@@ -6,7 +6,7 @@ import threading
 from bs4 import BeautifulSoup
 
 bot = telebot.TeleBot("Bot_Token_Here")
-CHAT_ID = "6033189501"
+CHAT_ID = "Chat_Id_Here"
 
 # ===== অটো ফাংশন =====
 def send_news():
