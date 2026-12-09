@@ -5,7 +5,7 @@ import time
 import threading
 from bs4 import BeautifulSoup
 
-bot = telebot.TeleBot("8827235553:AAFWoebzFW9k7tfCcml0tzTS15ExdknPL3k")
+bot = telebot.TeleBot("Bot_Token_Here")
 CHAT_ID = "6033189501"
 
 # ===== অটো ফাংশন =====
